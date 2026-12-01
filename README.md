@@ -3,17 +3,17 @@ The Strict-Citation Knowledge Assistant is a document-grounded Question Answerin
 
 Test from scratch on Windows
 Open a new PowerShell terminal and run:
-# 1. Clone the project
+1. Clone the project
 git clone YOUR_GITHUB_REPOSITORY_URL
 cd strict-citation-rag
-# 2. Create virtual environment
+2. Create virtual environment
 python -m venv venv
-# 3. Activate environment
+3. Activate environment
 .\venv\Scripts\Activate.ps1
-# 4. Install dependencies
+4. Install dependencies
 python -m pip install --upgrade pip
 pip install -r requirements.txt
-# 5. Configure environment
+5. Configure environment
 Copy-Item .env.example .env
 # 6. Place the required PDFs inside data/raw/
 # 7. Run document ingestion
