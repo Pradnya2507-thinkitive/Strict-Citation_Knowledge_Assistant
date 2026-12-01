@@ -37,14 +37,14 @@ Note: Retrieval and metadata preservation are implemented; the complete guardrai
 <img width="609" height="209" alt="image" src="https://github.com/user-attachments/assets/cf6aa7da-5cb0-4689-924e-6eda46bf2ffe" />
 
 Current Workflow : 
-1.       Load supported files from data/raw/ (PDF, Markdown and TXT).
-2.       Extract PDF text page by page using PyMuPDF; preserve filename and page number.
-3.       Inspect PDF pages for extracted text, embedded images and candidate tables.
-4.       Clean extracted text by normalizing whitespace and excessive blank lines.
-5.       Choose fixed-size or semantic chunking and preserve chunk metadata.
-6.       Generate embeddings using all-MiniLM-L6-v2.
-7.       Store chunk text, embeddings and metadata in a persistent ChromaDB collection.
-8.       Run a query embedding and use ChromaDB similarity search to retrieve candidate chunks.
+1. Load supported files from data/raw/ (PDF, Markdown and TXT).
+2. Extract PDF text page by page using PyMuPDF; preserve filename and page number.
+3. Inspect PDF pages for extracted text, embedded images and candidate tables.
+4. Clean extracted text by normalizing whitespace and excessive blank lines.
+5. Choose fixed-size or semantic chunking and preserve chunk metadata.
+6. Generate embeddings using all-MiniLM-L6-v2.
+7. Store chunk text, embeddings and metadata in a persistent ChromaDB collection.
+8. Run a query embedding and use ChromaDB similarity search to retrieve candidate chunks.
 
 
 
