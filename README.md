@@ -1,7 +1,10 @@
 # Strict-Citation_Knowledge_Assistant
 The Strict-Citation Knowledge Assistant is a document-grounded Question Answering application based on Retrieval-Augmented Generation (RAG). Its objective is to answer questions using only the supplied knowledge-base documents, provide verifiable source citations, and refuse when the retrieved evidence is missing or insufficient.
+
+
 Project Architecture:
 <img width="1910" height="2308" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/f8af4233-6fdc-4419-8709-015b9b178dac" />
+
 
 
 Test from scratch on Windows
@@ -48,6 +51,9 @@ Current Workflow :
 6. Generate embeddings using all-MiniLM-L6-v2.
 7. Store chunk text, embeddings and metadata in a persistent ChromaDB collection.
 8. Run a query embedding and use ChromaDB similarity search to retrieve candidate chunks.
+
+<img width="738" height="323" alt="image (1)" src="https://github.com/user-attachments/assets/091547d9-6d08-4fa3-9052-7b4998cb9237" />
+
 
 
 
