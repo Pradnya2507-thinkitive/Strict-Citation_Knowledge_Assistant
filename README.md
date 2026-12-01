@@ -1,5 +1,8 @@
 # Strict-Citation_Knowledge_Assistant
 The Strict-Citation Knowledge Assistant is a document-grounded Question Answering application based on Retrieval-Augmented Generation (RAG). Its objective is to answer questions using only the supplied knowledge-base documents, provide verifiable source citations, and refuse when the retrieved evidence is missing or insufficient.
+Project Architecture:
+<img width="1910" height="2308" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/f8af4233-6fdc-4419-8709-015b9b178dac" />
+
 
 Test from scratch on Windows
 Open a new PowerShell terminal and run:
