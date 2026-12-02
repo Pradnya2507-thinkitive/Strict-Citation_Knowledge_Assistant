@@ -1,11 +1,56 @@
 # Strict-Citation_Knowledge_Assistant
+# Summary
 The Strict-Citation Knowledge Assistant is a document-grounded Question Answering application based on Retrieval-Augmented Generation (RAG). Its objective is to answer questions using only the supplied knowledge-base documents, provide verifiable source citations, and refuse when the retrieved evidence is missing or insufficient.
 
 
 Project Architecture:
 <img width="1910" height="2308" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/f8af4233-6fdc-4419-8709-015b9b178dac" />
 
-
+Folder Structure : 
+strict-citation-rag/
+│
+├── data/
+├── indexes/
+│
+├── src/
+│   ├── embeddings/
+│   │   ├── __init__.py
+│   │   └── embedding_service.py
+│   │
+│   ├── evaluation/
+│   ├── generation/
+│   ├── guardrails/
+│   │
+│   ├── indexing/
+│   │   ├── __init__.py
+│   │   └── vector_store.py
+│   │
+│   ├── ingestion/
+│   │   ├── __init__.py
+│   │   ├── document_loader.py
+│   │   ├── fixed_chunker.py
+│   │   ├── pdf_parser.py
+│   │   ├── semantic_chunker.py
+│   │   └── text_cleaner.py
+│   │
+│   ├── retrieval/
+│   └── config.py
+│
+├── tests/
+├── vector_store/
+│   └── chroma_db/
+│
+├── venv/
+├── .env.example
+├── .gitignore
+├── app.py
+├── eval.py
+├── ingest.py
+├── README.md
+├── requirements.txt
+├── test_chunking_comparison.py
+├── test_loader.py
+└── test_search.py
 
 Test from scratch on Windows
 Open a new PowerShell terminal and run:
