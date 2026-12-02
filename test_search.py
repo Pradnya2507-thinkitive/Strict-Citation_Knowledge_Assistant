@@ -7,7 +7,10 @@ def main():
     embedding_service = EmbeddingService()
     vector_store = VectorStore()
 
-    query = "What are the core functions of the NIST AI Risk Management Framework?"
+    # query = "What are the core functions of the NIST AI Risk Management Framework?"
+
+    # print("\nQuestion:", query)
+    query = input("\nEnter your question: ")
 
     print("\nQuestion:", query)
 
